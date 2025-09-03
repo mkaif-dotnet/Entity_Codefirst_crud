@@ -1,0 +1,25 @@
+﻿@model Entity_Codefirst_crud.Models.tblUser
+@{
+    ViewBag.Title = "UserForm";
+}
+
+<h2>UserForm</h2>
+@using (Html.BeginForm("UserForm", "User", FormMethod.Post))
+{
+    @Html.HiddenFor(m => m.Uid)
+    <table>
+        <tr>
+            <td>User Name</td>
+            <td>@Html.TextBoxFor(m => m.Name)</td>
+        </tr>
+        <tr>
+            <td>User Age</td>
+            <td>@Html.TextBoxFor(m => m.Age)</td>
+        </tr>
+        <tr>
+            <td></td>
+            <td><input type="submit" value="@ViewBag.BT" /></td>
+        </tr>
+    </table>
+}
+
